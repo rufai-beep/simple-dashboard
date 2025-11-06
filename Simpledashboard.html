@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Dashboard</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+   <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="logo">
+        <h2>C</h2>
+      </div>
+      <ul class="menu">
+        <li><i class="fa fa-home"></i> Home</li>
+        <li><i class="fa fa-table"></i> Table</li>
+        <li><i class="fa fa-utensils"></i> Menu</li>
+        <li><i class="fa fa-shopping-cart"></i> Order</li>
+        <li><i class="fa fa-clock"></i> History</li>
+        <li><i class="fa fa-chart-line"></i> Report</li>
+        <li><i class="fa fa-bell"></i> Alert</li>
+        <li><i class="fa fa-gear"></i> Settings</li>
+      </ul>
+      <div class="profile">
+        <img src="https://via.placeholder.com/40" alt="profile">
+        <span>Profile</span>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <div class="profile-card">
+        <img src="https://via.placeholder.com/100" alt="User" class="user-img" />
+        <h3>Roland Donald</h3>
+        <p>Cashier</p>
+        <button class="info-btn active">Personal Information</button>
+        <button class="info-btn">Login & Password</button>
+        <button class="info-btn">Log Out</button>
+      </div>
+
+      <div class="info-section">
+        <h2>Personal Information</h2>
+        <form>
+          <div class="gender">
+            <label><input type="radio" name="gender"> Male</label>
+            <label><input type="radio" name="gender"> Female</label>
+          </div>
+
+          <div class="form-group">
+            <div>
+              <label>First Name</label>
+              <input type="text" placeholder="Roland">
+            </div>
+            <div>
+              <label>Last Name</label>
+              <input type="text" placeholder="Donald">
+            </div>
+          </div>
+
+          <label>Email</label>
+          <input type="email" value="rolandDonald@mail.com">
+          <span class="verified">✔ Verified</span>
+
+          <label>Address</label>
+          <input type="text" value="3605 Parker Rd.">
+
+          <div class="form-group">
+            <div>
+              <label>Phone Number</label>
+              <input type="text" value="(405) 555-0128">
+            </div>
+            <div>
+              <label>Date of Birth</label>
+              <input type="text" value="1 Feb, 1995">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <div>
+              <label>Location</label>
+              <input type="text" value="Atlanta, USA">
+            </div>
+            <div>
+              <label>Postal Code</label>
+              <input type="text" value="30301">
+            </div>
+          </div>
+
+          <div class="btns">
+            <button type="button" class="discard">Discard Changes</button>
+            <button type="submit" class="save">Save Changes</button>
+          </div>
+        </form>
+      </div>
+    </main>
+  </div> 
+</body>
+</html>
